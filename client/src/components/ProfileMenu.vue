@@ -124,9 +124,10 @@ const handleLogout = () => {
   display: flex;
   align-items: center;
   gap: 0.625rem;
-  padding: 0.5rem 0.875rem;
-  background: white;
-  border: 1px solid #e2e8f0;
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  background: transparent;
+  border: 1px solid var(--sidebar-border, #1e293b);
   border-radius: 8px;
   cursor: pointer;
   transition: all 0.2s ease;
@@ -134,8 +135,12 @@ const handleLogout = () => {
 }
 
 .profile-button:hover {
-  background: #f8fafc;
-  border-color: #cbd5e1;
+  background: var(--sidebar-hover-bg, #1e293b);
+}
+
+.profile-button:focus-visible {
+  outline: 2px solid var(--sidebar-active-text, #60a5fa);
+  outline-offset: 2px;
 }
 
 .avatar {
@@ -155,11 +160,17 @@ const handleLogout = () => {
 .profile-name {
   font-size: 0.875rem;
   font-weight: 500;
-  color: #0f172a;
+  color: var(--sidebar-text, #cbd5e1);
+  flex: 1;
+  text-align: left;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .chevron {
-  color: #64748b;
+  color: var(--sidebar-text-muted, #94a3b8);
   transition: transform 0.2s ease;
 }
 
@@ -169,8 +180,9 @@ const handleLogout = () => {
 
 .dropdown-menu {
   position: absolute;
-  top: calc(100% + 0.5rem);
-  right: 0;
+  /* Open to the right of the sidebar, bottom-aligned to the trigger */
+  left: calc(100% + 0.5rem);
+  bottom: 0;
   min-width: 280px;
   background: white;
   border: 1px solid #e2e8f0;
