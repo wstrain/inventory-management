@@ -6,6 +6,11 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
+    reports: 'Reports',
+    openMenu: 'Open navigation',
+    closeMenu: 'Close navigation',
+    primary: 'Primary',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -126,6 +131,18 @@ export default {
       status: 'Status',
       expectedDelivery: 'Expected Delivery',
       actualDelivery: 'Actual Delivery'
+    },
+    submitted: {
+      title: 'Submitted Orders',
+      description: 'Restocking orders placed from the Restocking tab',
+      empty: 'No restocking orders have been submitted yet.',
+      orderNumber: 'Order #',
+      submittedOn: 'Submitted',
+      items: 'Items',
+      total: 'Total',
+      expectedDelivery: 'Expected Delivery',
+      leadTime: 'Lead Time',
+      leadTimeDays: '{days} days'
     }
   },
 
@@ -186,6 +203,36 @@ export default {
       trend: 'Trend',
       period: 'Period'
     }
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Recommended restocking for forecasted demand, within your budget',
+    budget: 'Available budget',
+    recommendations: 'Recommended items',
+    noRecommendations: 'No items need restocking within this budget.',
+    loading: 'Calculating recommendations...',
+    columns: {
+      sku: 'SKU',
+      name: 'Item',
+      trend: 'Trend',
+      forecast: 'Forecast',
+      onHand: 'On Hand',
+      shortfall: 'Shortfall',
+      unitCost: 'Unit Cost',
+      quantity: 'Order Qty',
+      lineTotal: 'Line Total'
+    },
+    totalCost: 'Total cost',
+    remainingBudget: 'Remaining budget',
+    leadTime: 'Expected lead time',
+    leadTimeDays: '{days} days',
+    placeOrder: 'Place Order',
+    placing: 'Placing order...',
+    orderPlaced: 'Order {orderNumber} submitted. Expected delivery: {date}.',
+    orderFailed: 'Could not place the order. Please try again.',
+    loadFailed: 'Could not load recommendations. Please try again.'
   },
 
   // Filters

@@ -6,6 +6,11 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充',
+    reports: 'レポート',
+    openMenu: 'ナビゲーションを開く',
+    closeMenu: 'ナビゲーションを閉じる',
+    primary: 'メイン',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -126,6 +131,18 @@ export default {
       status: 'ステータス',
       expectedDelivery: '予定配達日',
       actualDelivery: '実際の配達日'
+    },
+    submitted: {
+      title: '送信済み注文',
+      description: '補充タブから送信された補充注文',
+      empty: 'まだ補充注文は送信されていません。',
+      orderNumber: '注文番号',
+      submittedOn: '送信日',
+      items: '品目',
+      total: '合計',
+      expectedDelivery: '配達予定日',
+      leadTime: 'リードタイム',
+      leadTimeDays: '{days}日'
     }
   },
 
@@ -186,6 +203,36 @@ export default {
       trend: 'トレンド',
       period: '期間'
     }
+  },
+
+  // Restocking
+  restocking: {
+    title: '補充',
+    description: '予測需要に基づく推奨補充を、予算内で表示します',
+    budget: '利用可能な予算',
+    recommendations: '推奨品目',
+    noRecommendations: 'この予算内で補充が必要な品目はありません。',
+    loading: '推奨を計算しています...',
+    columns: {
+      sku: 'SKU',
+      name: '品目',
+      trend: 'トレンド',
+      forecast: '予測',
+      onHand: '在庫数',
+      shortfall: '不足数',
+      unitCost: '単価',
+      quantity: '注文数',
+      lineTotal: '小計'
+    },
+    totalCost: '合計金額',
+    remainingBudget: '残り予算',
+    leadTime: '想定リードタイム',
+    leadTimeDays: '{days}日',
+    placeOrder: '注文する',
+    placing: '注文を送信しています...',
+    orderPlaced: '注文 {orderNumber} を送信しました。配達予定日: {date}',
+    orderFailed: '注文を送信できませんでした。もう一度お試しください。',
+    loadFailed: '推奨を読み込めませんでした。もう一度お試しください。'
   },
 
   // Filters
